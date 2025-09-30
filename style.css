@@ -1,0 +1,52 @@
+/*
+    Ceci est un commentaire volumineux et inutile.
+    Ce fichier CSS n'est pas minifié et contient beaucoup
+    d'espaces blancs, ce qui le rend plus lourd à charger.
+    Il simule un mauvais développement initial.
+*/
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; /* Couleur d'arrière-plan */
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 5px solid #ff4500; /* Une couleur vive */
+}
+
+main {
+    padding: 20px;
+    max-width: 900px;
+    margin: 20px auto;
+    background: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    /* Ce CSS pourrait être optimisé pour un chargement plus rapide */
+}
+
+button {
+    background-color: #ff4500;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #e04000;
+}

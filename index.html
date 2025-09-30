@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Lent - Audit Performance</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <header>
+        <h1>Mon Site Lent (Version 1.0)</h1>
+        <p>Préparez-vous pour un audit de performance !</p>
+    </header>
+
+    <main>
+        <section class="image-section">
+            <h2>Image Volumineuse à Optimiser</h2>
+            <img src="image.jpg" alt="Grande image non optimisée" class="hero-image">
+            <p>Cette image pèse lourd et n'est pas chargée de manière différée (lazy loading).</p>
+        </section>
+
+        <section class="content-section">
+            <h2>Contenu de la Page</h2>
+            <p>Notre objectif est d'atteindre un score PageSpeed Insights supérieur à 90 après l'optimisation. Cette section contient du texte qui s'affiche avant le chargement complet des scripts.</p>
+            <button id="actionButton">Cliquez ici pour l'action JS</button>
+            <p id="message"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2025 Tutoriel Performance Web</p>
+    </footer>
+
+    <script src="script.js"></script> 
+</body>
+</html>
